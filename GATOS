@@ -1,1 +1,11 @@
+# En tu carpeta local
+mkdir GATOS PERROS
+move GATO1.jpg GATOS\
+move GATO2.jpg GATOS\
+move PERRO1.jpg PERROS\
+move PERRO2.jpg PERROS\
+
+git add .
+git commit -m "fix: organizar imágenes en carpetas GATOS y PERROS"
+git push origin main
 
